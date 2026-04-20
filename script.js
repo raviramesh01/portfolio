@@ -68,3 +68,18 @@ function typeEffect() {
 document.addEventListener("DOMContentLoaded", () => {
     typeEffect();
 });
+
+// Scroll Reveal Animation using IntersectionObserver
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+}, { threshold: 0.1 });
+
+// Initialize observer once DOM is loaded
+document.addEventListener("DOMContentLoaded", () => {
+    const hiddenElements = document.querySelectorAll('.hidden');
+    hiddenElements.forEach((el) => observer.observe(el));
+});
