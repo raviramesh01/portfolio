@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi - Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--header section code-->
+    <header class="header">
+        <a href="#home" class="logo">Ravi</a>
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#testimonial">Testimonial</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <!--Home Section Code-->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, It's <span>Ravi</span></h1>
+            <h3 class="text-animation">I'm a <span></span></h3>
+            <p>Welcome to my professional portfolio. I specialize in building stunning, responsive, and dynamic web
+                applications. Let's create something amazing together.</p>
+
+            <div class="social-icons">
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+                <a href="#"><i class='bx bxl-github'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+            </div>
+
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+
+        <div class="home-img-container">
+            <img src="car.jpg" class="home-img" alt="Profile Image">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="car.jpg" alt="About Image">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Passionate Web Developer</h3>
+            <p>I am a dedicated and creative professional with a strong focus on delivering high-quality digital
+                experiences. With a keen eye for modern design aesthetics and a deep understanding of core web
+                technologies, I transform ideas into beautifully functional websites. My journey in tech is driven by
+                continuous learning and a passion for crafting elegant solutions to complex problems.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Services</span></h2>
+
+        <div class="services-container">
+            <div class="service-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Web Development</h3>
+                <p>Building responsive, high-performance websites using modern technologies and best practices.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial" id="testimonial">
+        <h2 class="heading">Client <span>Testimonials</span></h2>
+
+        <div class="testimonial-container">
+            <div class="testimonial-box">
+                <div class="testimonial-content">
+                    <p>"Ravi is an exceptional talent. The attention to detail and commitment to quality resulted in a
+                        website that exceeded all our expectations. Highly recommended!"</p>
+                    <div class="client-info">
+                        <img src="car.jpg" alt="Client 1">
+                        <div>
+                            <h4>John Doe</h4>
+                            <span>CEO, TechCorp</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-box">
+                <div class="testimonial-content">
+                    <p>"Working with Ravi was a breeze. The project was delivered on time and the communication
+                        throughout was fantastic. A true professional."</p>
+                    <div class="client-info">
+                        <img src="car.jpg" alt="Client 2">
+                        <div>
+                            <h4>Jane Smith</h4>
+                            <span>Marketing Director</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <form action="https://formsubmit.co/raviramesh282005@gmail.com" method="POST">
+            <!-- FormSubmit config -->
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New Portfolio Contact Submission!">
+            
+            <div class="input-box">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-box">
+                <input type="number" name="mobile" placeholder="Mobile Number" required>
+                <input type="text" name="subject" placeholder="Email Subject" required>
+            </div>
+            <textarea name="message" id="" cols="30" rows="10" placeholder="Your Message" required></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Ravi | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
